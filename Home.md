@@ -26,5 +26,19 @@
  - We ensure that our products meet our strict standards for quality and durability. 
  - Plus, we regularly offer sales and discounts to help you save even more.
     
- #Summary
- Thank you for choosing our online retail store for your shopping needs. We look forward to serving you!
+  ::: mermaid
+ sequenceDiagram
+  participant U as User
+  participant A as Your app
+  participant D as Azure DevOps
+  U->>A: Use your app
+  A->>D: Request authorization for user
+  D-->>U: Request authorization
+  U->>D: Grant authorization
+  D-->>A: Send authorization code
+  A->>D: Get access token
+  D-->>A: Send access token
+  A->>D: Call REST API with access token
+  D-->>A: Respond to REST API
+  A-->>U: Relay REST API response
+ :::
