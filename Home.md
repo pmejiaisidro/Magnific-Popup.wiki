@@ -26,7 +26,7 @@
  - We ensure that our products meet our strict standards for quality and durability. 
  - Plus, we regularly offer sales and discounts to help you save even more.
     
-  ::: mermaid
+``` mermaid
  sequenceDiagram
   participant U as User
   participant A as Your app
@@ -41,4 +41,4 @@
   A->>D: Call REST API with access token
   D-->>A: Respond to REST API
   A-->>U: Relay REST API response
- :::
+```
